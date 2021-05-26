@@ -18,7 +18,7 @@ For Clients, there is a frontend Javascript library (RavJS) that enables anyone 
 ### Helper libraries
 * [RavML](ravml.md): Machine learning specific library
 * RavDL (Coming soon): Deep learning specific library
-* [RavViz](ravviz.md): Frontend dashboard to see operations and client connections
+* [RavViz](RavViz.md): Frontend dashboard to see operations and client connections
 
 ### Client libraries
-* [RavJS](ravjs.md): Frontend script for browers to retrieve and calculate operations from Users
+* [RavJS](RavJS.md): Frontend script for browers to retrieve and calculate operations from Users
