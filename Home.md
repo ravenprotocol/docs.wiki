@@ -1,16 +1,24 @@
-# Raven Distribution Framework: Documentation
+# Raven Distribution Framework (Alpha)
 
-[Github](https://github.com/ravenprotocol)
+The Raven Distribution Framework (RDF) is a community-developed implementation of the decentralized computing model outlined by [Raven Protocol](https://www.ravenprotocol.com/). Within the Raven ecosystem today, there are two main actors: 
 
-## Install mkdocs
+* **Users:** Create models that need to be trained
+* **Clients:** Provide computational power to train the models
 
-`pip3 install mkdocs`
+For Users, there are three core libraries that drive the main function for computation distribution ([RavCom](RavCom), [RavOP](RavOp), and [RavSock](RavSock)), along with a growing list of libraries that extend the core to be more developer-friendly to use.
 
-## Run docs locally
+For Clients, there is a frontend Javascript library (RavJS) that enables anyone with a browser to contribute processing power. Additional clients are in consideration, such as Go and Rust (looking for community devs!).
 
-`mkdocs serve`
+### Core libraries
 
-## How to contribute
-* Clone the repository
-* Create a branch and push your changes
-* Create a pull request
+* [RavCom](RavCom): Handles operation distribution and communication with databases.
+* [RavOP](RavOp): Core operations models for distributed computation
+* [RavSock](RavSock): Socket server for client connections
+
+### Helper libraries
+* [RavML](RavML): Machine learning specific library
+* RavDL (Coming soon): Deep learning specific library
+* [RavViz](RavViz): Frontend dashboard to see operations and client connections
+
+### Client libraries
+* [RavJS](RavJS): Frontend script for browers to retrieve and calculate operations from Users

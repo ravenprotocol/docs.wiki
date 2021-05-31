@@ -30,7 +30,7 @@ brew services start mysql
 
 3. Run CLI wizard to create a root user
 
-    mysql_secure_installation
+        mysql_secure_installation
 
 
 #### Redis DB
