@@ -26,6 +26,13 @@ Install RavOp
 
     pip install https://github.com/ravenprotocol/ravop.git
 
+##### This step will automatically install the dependencies
+
+Set RAVSOCK_SERVER_URL in the ravop/config.py file
+
+    RAVSOCK_SERVER_URL = "http://0.0.0.0:9999/"
+    
+#### Note: Make sure ravsock is up and running
 
 ### Initializing Tensors , Scalars and Graphs
     
@@ -45,7 +52,7 @@ These data types can be initialized as follows:
 
 
 
-###Example
+### Example
 We can use raven ops to operate on these Tensors. Let's consider adding two Tensors .
 Adding two tensors can be achieved using the R.add() operation
 
@@ -164,11 +171,10 @@ Op name |parameters|
 |find_indices|
 |shape|
 
+Federated Learning
 
-
-
-
-
-
-
-##### This step will automatically install the dependencies
+Op name |parameters|
+|---|---|
+|federated_mean|
+|federated_variance|
+|federated_standard_deviation|
